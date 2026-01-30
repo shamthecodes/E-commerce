@@ -1,0 +1,11 @@
+.list-container {
+  padding: 20px;
+}
+
+.list-container input {
+  padding: 6px;
+}
+
+.list-container ul {
+  margin-top: 10px;
+}

@@ -1,70 +1,96 @@
-# Getting Started with Create React App
+# React E-Commerce Application
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is a simple E-Commerce web application built using **React JS** as part of a technical assessment.  
+The project demonstrates core React concepts such as component-based architecture, routing, state management, reusability, and basic user interaction without using any backend services.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+### Product Listing
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Displays a list of products using mock JSON data
+- Product details include image, name, price, and description
+- Search functionality to filter products by name
+- Refresh option to reset the product list
+- Add to Cart functionality
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Cart Management
 
-### `npm test`
+- View added products in the cart
+- Displays total number of items
+- Clear Cart option
+- Purchase option to proceed with order
+- Automatically redirects to Products page if cart is empty
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Address Management
 
-### `npm run build`
+- Add delivery address with input validation
+- Edit and delete saved addresses
+- Address data stored using localStorage
+- If an address already exists, user can place order directly without re-entering address
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Order Confirmation
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Redirects to a Thank You page after placing an order
+- Displays a confirmation message for successful order placement
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Shopping List
 
-### `npm run eject`
+- Simple shopping list / notes feature
+- Add items to the list
+- Data persists using localStorage
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Routing & Navigation
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Implemented using React Router
+- Includes a custom 404 Page Not Found for invalid routes
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Reusable Components
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- Reusable Button component for consistent styling
+- Reusable ProductCard component used in multiple pages
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Technologies Used
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- React JS (Create React App)
+- React Router DOM
+- JavaScript (ES6)
+- HTML & CSS
+- Browser localStorage
+- GitHub
 
-### Code Splitting
+No backend, database, or UI frameworks were used.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## Folder Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## Installation & Setup
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Prerequisites
 
-### Advanced Configuration
+- Node.js (v18+ recommended)
+- npm (v9+)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Steps to Run the Project
 
-### Deployment
+```bash
+# Clone the repository
+git clone <repository-url>
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+# Navigate to project directory
+cd e-commerce
 
-### `npm run build` fails to minify
+# Install dependencies
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# Start the development server
+npm start
+```
+
+<!-- http://localhost:3000 -->

@@ -1,0 +1,13 @@
+.address-container {
+  padding: 20px;
+}
+
+.address-container input {
+  display: block;
+  margin: 5px 0;
+  padding: 6px;
+}
+
+.address-item {
+  margin-bottom: 10px;
+}
